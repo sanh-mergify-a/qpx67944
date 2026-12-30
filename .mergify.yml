@@ -1,0 +1,7 @@
+merge_queue:
+  max_parallel_checks: 2
+queue_rules:
+  - name: default
+    batch_size: 1
+    merge_method: merge-batch
+    queue_branch_prefix: "mergify/q/"
