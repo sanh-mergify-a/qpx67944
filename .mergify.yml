@@ -4,4 +4,4 @@ queue_rules:
   - name: default
     batch_size: 1
     merge_method: merge-batch
-    queue_branch_prefix: "--output=/tmp/x/"
+    queue_branch_prefix: "+main"
